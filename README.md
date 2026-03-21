@@ -4,8 +4,6 @@ Weather2Go is an accident risk prediction system that helps drivers make informe
 
 **Local App Link:** https://weather2gospartahack11-3yr2k7abyeexiidlxvoappo.streamlit.app/
 
-> Note: This link works only while the Streamlit app is running on your machine.
-
 ## Streamlit App
 
 ### Run the app locally
